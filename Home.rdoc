@@ -57,6 +57,9 @@ Before the end of the project, the wiki-page will be devoted to a visual demonst
 
 == Libraries
 === Pandas
+(1) Add another hot commands to the file 'pandas hot commands'; 
+(2) Add some description and create links to documented desciption of the commands for faster access;
+(3) Add file 'Pandas basic opportunities' with a brief Into to this library and demostration on the real data;
 === Matplotlib
 === NumPy
 === Scikit-learn
